@@ -1,0 +1,6 @@
+fetch is a function used for making http requests to fectch resourses 
+json style data, images, files.
+it simplifies asychronus data fetching in javascript and its used for interacting with apis to retrive and sen data asychronusly over the web.
+fetch(url, {method: "get"})
+
+
